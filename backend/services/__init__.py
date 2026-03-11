@@ -1,0 +1,3 @@
+"""
+Servicios compartidos del proyecto.
+"""

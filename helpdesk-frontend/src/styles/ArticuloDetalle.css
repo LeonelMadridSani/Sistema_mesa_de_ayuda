@@ -1,0 +1,256 @@
+/* Estilos para Detalle de Artículo de Conocimiento */
+
+.articulo-detalle-container {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.articulo-content-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+/* Header del artículo */
+.articulo-header {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.articulo-categoria-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.categoria-icon {
+  font-size: 1.5rem;
+}
+
+.categoria-text {
+  font-weight: 600;
+  color: #1976d2;
+  font-size: 0.9rem;
+}
+
+.articulo-titulo-detalle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 24px 0;
+  line-height: 1.3;
+}
+
+.articulo-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 20px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.metadata-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.metadata-label {
+  color: #999;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.metadata-value {
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Cuerpo del artículo */
+.articulo-body {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.articulo-contenido {
+  color: #333;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.articulo-parrafo {
+  margin: 0 0 20px 0;
+}
+
+.articulo-parrafo:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer con acciones */
+.articulo-footer-section {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.articulo-footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-pregunta h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.footer-pregunta p {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.footer-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.btn-secondary,
+.btn-primary {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d0d0d0;
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-volver {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-volver:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Estado de error */
+.error-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: 32px auto;
+  max-width: 600px;
+}
+
+.error-state h2 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+.error-state p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .articulo-content-wrapper {
+    padding: 20px 16px;
+  }
+
+  .articulo-header {
+    padding: 24px 20px;
+  }
+
+  .articulo-titulo-detalle {
+    font-size: 1.8rem;
+  }
+
+  .articulo-metadata {
+    gap: 16px;
+  }
+
+  .articulo-body {
+    padding: 24px 20px;
+  }
+
+  .articulo-contenido {
+    font-size: 1rem;
+  }
+
+  .articulo-footer-content {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .footer-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-secondary,
+  .btn-primary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .articulo-titulo-detalle {
+    font-size: 1.5rem;
+  }
+
+  .articulo-metadata {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
