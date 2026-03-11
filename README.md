@@ -1,4 +1,4 @@
-# 🎫 Sistema de Gestión de Tickets de Soporte
+# 🎫 Sistema de Gestión de solicitudes de Soporte técnico 
 
 Sistema completo de Mesa de Ayuda (Helpdesk) para gestión de tickets de soporte técnico con autenticación JWT, roles de usuario y panel administrativo.
 
